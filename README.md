@@ -1,6 +1,6 @@
-# AI Data Engineering
+# Hi there 👋
 
-Building reliable data pipelines and putting machine learning and LLM features into production.
+Welcome! I turn raw data into reliable pipelines — and bring ML and LLM features all the way to production.
 
 ### Focus
 - **Data platforms** — batch and streaming pipelines, lakehouse architecture, data modeling
