@@ -1,9 +1,11 @@
-Hi there 👋
+# AI Data Engineering
 
-I focus on **transforming data into decisions**.
+Building reliable data pipelines and putting machine learning and LLM features into production.
 
-Working on analysis, data quality and visualization  
-to support better business understanding.
+### Focus
+- **Data platforms** — batch and streaming pipelines, lakehouse architecture, data modeling
+- **Data quality** — automated tests, data contracts, monitoring
+- **ML & LLM in production** — model serving, drift monitoring, evaluated retrieval-augmented generation
 
 ### Stack
-`SQL` · `Python` · `Power BI` · `Data Analysis`
+`SQL` · `Python` · `Spark` · `Kafka` · `dbt` · `Airflow` · `Docker` · `Azure` · `Databricks` · `MLflow` · `FastAPI` · `PostgreSQL` · `pgvector`
